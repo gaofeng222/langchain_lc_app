@@ -1,0 +1,24 @@
+[project]
+name = "pythonproject"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-deepseek>=1.2.1",
+    "notebook>=7.7.0",
+    "openai>=3.76.1",
+    "python-dotenv>=1.2.5",
+]
+
+[project.scripts]
+pythonproject = "pythonproject:main"
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
